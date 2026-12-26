@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//anshug//boston-cyber-map//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Boston Security Conferences 2027
+BEGIN:VEVENT
+UID:boston-application-security-conference-basc-2027@boston-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Boston Application Security Conference (BASC)
+LOCATION:Boston Marriott Cambridge\, Cambridge
+URL:https://basconf.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:secureworld-boston-2027@boston-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:SecureWorld Boston
+LOCATION:Hynes Convention Center\, Boston
+URL:https://www.secureworld.io/events/boston-ma-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-official-cybersecurity-summit-boston-spring-2027@boston-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:The Official Cybersecurity Summit: Boston (spring)
+LOCATION:The Westin Copley Place\, Boston
+URL:https://cybersecuritysummit.com/summits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:minutecon-2027@boston-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270502
+SUMMARY:MinuteCon
+LOCATION:Boston Marriott Cambridge\, Cambridge
+URL:https://minutecon.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:healthsec-usa-summit-2027@boston-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270603
+SUMMARY:HealthSec USA Summit
+LOCATION:Venue to be announced\, Boston
+URL:https://healthsec.cs4ca.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-official-cybersecurity-summit-boston-fall-2027@boston-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:The Official Cybersecurity Summit: Boston (fall)
+LOCATION:The Westin Copley Place\, Boston
+URL:https://cybersecuritysummit.com/summits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:futurecon-boston-2027@boston-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:FutureCon Boston
+LOCATION:Venue to be announced\, Boston area
+URL:https://futureconevents.com/events/boston-ma-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
