@@ -1,0 +1,78 @@
+# Boston Cyber Map
+
+> A free, open directory of the Boston cybersecurity ecosystem by Anshu Gupta: 15 security communities with organizers and activity status, 10 security conferences, 14 cybersecurity product companies and 4 service providers. Communities last checked 25 December 2026. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
+
+## Pages
+
+- [Home](https://anshug.github.io/boston-cyber-map/): Overview of the map.
+- [Communities](https://anshug.github.io/boston-cyber-map/communities/): Security communities, their organizers, links and most recent event found.
+- [Conferences](https://anshug.github.io/boston-cyber-map/conferences/): Security conferences in 2027. [Calendar file](https://anshug.github.io/boston-cyber-map/conferences-2027.ics)
+- [Companies](https://anshug.github.io/boston-cyber-map/companies/): Cybersecurity product companies headquartered in the area.
+- [Service Providers](https://anshug.github.io/boston-cyber-map/service-providers/): Security service providers headquartered in the area.
+
+## Data
+
+- [communities.csv](https://anshug.github.io/boston-cyber-map/communities.csv), [officers.csv](https://anshug.github.io/boston-cyber-map/officers.csv), [conferences.csv](https://anshug.github.io/boston-cyber-map/conferences.csv), [companies.csv](https://anshug.github.io/boston-cyber-map/companies.csv), [service-providers.csv](https://anshug.github.io/boston-cyber-map/service-providers.csv)
+- [Source on GitHub](https://github.com/anshug/boston-cyber-map)
+
+## Communities
+
+- [Boston Security Meetup](https://www.meetup.com/the-boston-security-meetup/): status Active
+- [OWASP Boston Chapter](https://owasp.org/chapters/boston): status Active
+- [Boston Hackers](https://hackers.boston/): status Active
+- [ISC2 Eastern Massachusetts Chapter](https://isc2easternma.org/): status Active
+- [ISACA New England Chapter](https://engage.isaca.org/newenglandchapter/home): status Active
+- [ISSA New England Chapter](https://issa-ne.org/): status Active
+- [IAPP KnowledgeNet, Boston](https://iapp.org/community/iapp-chapters/boston-ma): status Active
+- [InfraGard Boston Members Alliance](https://www.infragard-boston.org/): status Active
+- [AI Security Engineers, Boston](https://www.meetup.com/ai-security-engineers-boston/): status Active
+- [2600 Boston](https://mastodon.social/@2600boston): status Quiet
+- [Cloud Security Alliance, Boston Chapter](https://cloudsecurityalliance.org/chapters/boston-chapter): status Quiet
+- [DC617 (DEF CON Group Boston)](https://www.meetup.com/defcon617/): status Quiet
+- [WiCyS Massachusetts Affiliate](https://sites.google.com/view/wicysma/home): status Unconfirmed
+- [HTCIA New England Chapter](https://www.htcia.org/new_england/): status Unconfirmed
+- [CSNP Boston](https://www.meetup.com/bostonsecurity/): status Dormant
+
+## Conferences
+
+- [Boston Application Security Conference (BASC)](https://basconf.org/): Apr 3, 2027, Cambridge
+- [SecureWorld Boston](https://www.secureworld.io/events/boston-ma-2027): Apr 28-29, 2027, Boston
+- [The Official Cybersecurity Summit: Boston (spring)](https://cybersecuritysummit.com/summits/): Apr 29, 2027, Boston
+- [MinuteCon](https://minutecon.org/): Apr 30 - May 1, 2027, Cambridge
+- [HealthSec USA Summit](https://healthsec.cs4ca.com/): Jun 1-2, 2027, Boston
+- [The Official Cybersecurity Summit: Boston (fall)](https://cybersecuritysummit.com/summits/): Oct 14, 2027, Boston
+- [FutureCon Boston](https://futureconevents.com/events/boston-ma-2027/): Nov 11, 2027, Boston area
+- [Layer 8 Conference](https://layer8conference.com/): 2026 edition was in June; 2027 date not announced, Boston
+- [Boston Conference on Cyber Security](https://www.bc.edu/bc-web/schools/law/sites/boston-conference-on-cyber-security.html): 2026 edition was in October; 2027 date not announced, Newton
+- [BSides CambridgeMA](https://bsidescambridgema.org/): 2026 edition was scheduled for October; 2027 date not announced, Somerville
+
+## Companies
+
+- [Akamai](https://www.akamai.com): Network security, Cambridge
+- [Bitsight](https://bitsight.com): Governance, risk and compliance, Boston
+- [Cloaked](https://cloaked.com): Consumer security, Lowell
+- [Imprivata](https://imprivata.com): Identity and access, Waltham
+- [NETSCOUT](https://www.netscout.com): Network security, Westford
+- [Onapsis](https://onapsis.com): Application security, Boston
+- [OneSpan](https://www.onespan.com): Identity and access, Boston
+- [Rapid7](https://www.rapid7.com): Vulnerability and exposure management, Boston
+- [ReversingLabs](https://reversinglabs.com): Application security, Cambridge
+- [RSA](https://rsa.com): Identity and access, Burlington
+- [Seceon](https://seceon.com): Security operations, Westford
+- [Snyk](https://snyk.io): Application security, Boston
+- [Veracode](https://veracode.com): Application security, Burlington
+- [VulnCheck](https://vulncheck.com): Threat intelligence, Lexington
+
+## Service Providers
+
+- [GraVoc](https://gravoc.com): Managed IT and security, Peabody
+- [K logix](https://klogixsecurity.com): Security consulting, Brookline
+- [Thrive](https://thrivenextgen.com): Managed IT and security, Foxborough
+- [Towerwall](https://towerwall.com): Security consulting, Framingham
+
+## Related
+
+- [Bay Area Cyber Map](https://anshug.github.io/bay-area-cyber-map/)
+- [New York City Cyber Map](https://anshug.github.io/nyc-cyber-map/)
+- [Washington DC Cyber Map](https://anshug.github.io/washington-dc-cyber-map/)
+- [Anshu Gupta](https://www.anshugupta.com/)
