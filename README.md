@@ -89,57 +89,57 @@ For events elsewhere, see [Global Cybersecurity Conferences 2027](https://github
 
 **Application security (4)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Onapsis](https://onapsis.com) | [Boston](https://onapsis.com/contact) | [LinkedIn](https://www.linkedin.com/company/onapsis/) | - |
-| [ReversingLabs](https://reversinglabs.com) | [Cambridge](https://reversinglabs.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/reversinglabs/) | - |
-| [Snyk](https://snyk.io) | [Boston](https://snyk.io/contact-us) | [LinkedIn](https://www.linkedin.com/company/snyk/) | - |
-| [Veracode](https://veracode.com) | [Burlington](https://veracode.com/contact) | [LinkedIn](https://www.linkedin.com/company/veracode/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Onapsis](https://onapsis.com) | [Boston](https://onapsis.com/contact) | [LinkedIn](https://www.linkedin.com/company/onapsis/) |
+| [ReversingLabs](https://reversinglabs.com) | [Cambridge](https://reversinglabs.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/reversinglabs/) |
+| [Snyk](https://snyk.io) | [Boston](https://snyk.io/contact-us) | [LinkedIn](https://www.linkedin.com/company/snyk/) |
+| [Veracode](https://veracode.com) | [Burlington](https://veracode.com/contact) | [LinkedIn](https://www.linkedin.com/company/veracode/) |
 
 **Consumer security (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Cloaked](https://cloaked.com) | [Lowell](https://cloaked.com/privacy) | [LinkedIn](https://www.linkedin.com/company/cloaked-inc/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Cloaked](https://cloaked.com) | [Lowell](https://cloaked.com/privacy) | [LinkedIn](https://www.linkedin.com/company/cloaked-inc/) |
 
 **Governance, risk and compliance (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Bitsight](https://bitsight.com) | [Boston](https://bitsight.com/contact) | [LinkedIn](https://www.linkedin.com/company/bitsight/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Bitsight](https://bitsight.com) | [Boston](https://bitsight.com/contact) | [LinkedIn](https://www.linkedin.com/company/bitsight/) |
 
 **Identity and access (3)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Imprivata](https://imprivata.com) | [Waltham](https://imprivata.com/contact) | [LinkedIn](https://www.linkedin.com/company/imprivata/) | - |
-| [OneSpan](https://www.onespan.com) | [Boston](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001044777&type=10-K) | [LinkedIn](https://www.linkedin.com/company/onespan/) | - |
-| [RSA](https://rsa.com) | [Burlington](https://rsa.com/contact) | [LinkedIn](https://www.linkedin.com/company/rsasecurity/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Imprivata](https://imprivata.com) | [Waltham](https://imprivata.com/contact) | [LinkedIn](https://www.linkedin.com/company/imprivata/) |
+| [OneSpan](https://www.onespan.com) | [Boston](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001044777&type=10-K) | [LinkedIn](https://www.linkedin.com/company/onespan/) |
+| [RSA](https://rsa.com) | [Burlington](https://rsa.com/contact) | [LinkedIn](https://www.linkedin.com/company/rsasecurity/) |
 
 **Network security (2)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Akamai](https://www.akamai.com) | [Cambridge](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001086222&type=10-K) | [LinkedIn](https://www.linkedin.com/company/akamai-technologies/) | - |
-| [NETSCOUT](https://www.netscout.com) | [Westford](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001078075&type=10-K) | [LinkedIn](https://www.linkedin.com/company/netscout/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Akamai](https://www.akamai.com) | [Cambridge](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001086222&type=10-K) | [LinkedIn](https://www.linkedin.com/company/akamai-technologies/) |
+| [NETSCOUT](https://www.netscout.com) | [Westford](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001078075&type=10-K) | [LinkedIn](https://www.linkedin.com/company/netscout/) |
 
 **Security operations (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Seceon](https://seceon.com) | [Westford](https://seceon.com/contact) | [LinkedIn](https://www.linkedin.com/company/seceon/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Seceon](https://seceon.com) | [Westford](https://seceon.com/contact) | [LinkedIn](https://www.linkedin.com/company/seceon/) |
 
 **Threat intelligence (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [VulnCheck](https://vulncheck.com) | [Lexington](https://vulncheck.com/privacy) | [LinkedIn](https://www.linkedin.com/company/vulncheck/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [VulnCheck](https://vulncheck.com) | [Lexington](https://vulncheck.com/privacy) | [LinkedIn](https://www.linkedin.com/company/vulncheck/) |
 
 **Vulnerability and exposure management (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Rapid7](https://www.rapid7.com) | [Boston](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001560327&type=10-K) | [LinkedIn](https://www.linkedin.com/company/rapid7/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Rapid7](https://www.rapid7.com) | [Boston](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001560327&type=10-K) | [LinkedIn](https://www.linkedin.com/company/rapid7/) |
 
 ## Service providers with headquarters in the Greater Boston area
 
@@ -147,17 +147,17 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 
 **Managed IT and security (2)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [GraVoc](https://gravoc.com) | [Peabody](https://gravoc.com/about) | [LinkedIn](https://www.linkedin.com/company/gravoc/) | - |
-| [Thrive](https://thrivenextgen.com) | [Foxborough](https://thrivenextgen.com/contact) | [LinkedIn](https://www.linkedin.com/company/thrivenextgen/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [GraVoc](https://gravoc.com) | [Peabody](https://gravoc.com/about) | [LinkedIn](https://www.linkedin.com/company/gravoc/) |
+| [Thrive](https://thrivenextgen.com) | [Foxborough](https://thrivenextgen.com/contact) | [LinkedIn](https://www.linkedin.com/company/thrivenextgen/) |
 
 **Security consulting (2)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [K logix](https://klogixsecurity.com) | [Brookline](https://klogixsecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/klogix-llc/) | - |
-| [Towerwall](https://towerwall.com) | [Framingham](https://towerwall.com/contact) | [LinkedIn](https://www.linkedin.com/company/towerwall-inc./) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [K logix](https://klogixsecurity.com) | [Brookline](https://klogixsecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/klogix-llc/) |
+| [Towerwall](https://towerwall.com) | [Framingham](https://towerwall.com/contact) | [LinkedIn](https://www.linkedin.com/company/towerwall-inc./) |
 
 ## Other city maps
 
