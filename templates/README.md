@@ -1,4 +1,4 @@
-![Boston Cyber Map: security communities, conferences and companies in the Greater Boston area. By Anshu Gupta, with the Tejas, G-CISO and Fixin Security logos.](assets/banner.jpg)
+![Boston Cyber Map: security communities, conferences and companies in the Greater Boston area, with an illustration of the Zakim Bridge and the Boston skyline. By Anshu Gupta, with the Tejas, G-CISO and Fixin Security logos.](assets/banner.jpg)
 
 # Boston Cyber Map
 
