@@ -12,7 +12,7 @@
 
 ## Data
 
-- [communities.csv](https://anshug.github.io/boston-cyber-map/communities.csv), [officers.csv](https://anshug.github.io/boston-cyber-map/officers.csv), [conferences.csv](https://anshug.github.io/boston-cyber-map/conferences.csv), [companies.csv](https://anshug.github.io/boston-cyber-map/companies.csv), [service-providers.csv](https://anshug.github.io/boston-cyber-map/service-providers.csv)
+- [communities.csv](https://anshug.github.io/boston-cyber-map/communities.csv), [officers.csv](https://anshug.github.io/boston-cyber-map/officers.csv), [conferences.csv](https://anshug.github.io/boston-cyber-map/conferences.csv), [companies.csv](https://anshug.github.io/boston-cyber-map/companies.csv), [service-providers.csv](https://anshug.github.io/boston-cyber-map/service-providers.csv), [service-provider-founders.csv](https://anshug.github.io/boston-cyber-map/service-provider-founders.csv)
 - [Source on GitHub](https://github.com/anshug/boston-cyber-map)
 
 ## Communities
@@ -65,10 +65,10 @@
 
 ## Service Providers
 
-- [GraVoc](https://gravoc.com): Managed IT and security, Peabody
-- [K logix](https://klogixsecurity.com): Security consulting, Brookline
-- [Thrive](https://thrivenextgen.com): Managed IT and security, Foxborough
-- [Towerwall](https://towerwall.com): Security consulting, Framingham
+- [GraVoc](https://gravoc.com): Managed IT and security, Peabody, founded by David Gravel
+- [K logix](https://klogixsecurity.com): Security consulting, Brookline, founded by Kevin West
+- [Thrive](https://thrivenextgen.com): Managed IT and security, Foxborough, founded by Nate Wolfson and Chris Merrill and Calvin Wilder
+- [Towerwall](https://towerwall.com): Security consulting, Framingham, founded by Michelle Drolet
 
 ## Related
 

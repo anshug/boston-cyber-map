@@ -147,17 +147,17 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 
 **Managed IT and security (2)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [GraVoc](https://gravoc.com) | [Peabody](https://gravoc.com/about) | [LinkedIn](https://www.linkedin.com/company/gravoc/) |
-| [Thrive](https://thrivenextgen.com) | [Foxborough](https://thrivenextgen.com/contact) | [LinkedIn](https://www.linkedin.com/company/thrivenextgen/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [GraVoc](https://gravoc.com) | [Peabody](https://gravoc.com/about) | [LinkedIn](https://www.linkedin.com/company/gravoc/) | [David Gravel](https://www.linkedin.com/in/dave-gravel-a268117/), Founder |
+| [Thrive](https://thrivenextgen.com) | [Foxborough](https://thrivenextgen.com/contact) | [LinkedIn](https://www.linkedin.com/company/thrivenextgen/) | [Nate Wolfson](https://www.linkedin.com/in/natewolfson/), Co-Founder (no longer with the firm)<br>[Chris Merrill](https://www.linkedin.com/in/christopherwmerrill/), Co-Founder (no longer with the firm)<br>[Calvin Wilder](https://www.linkedin.com/in/calvinwilder/), Co-Founder (no longer with the firm) |
 
 **Security consulting (2)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [K logix](https://klogixsecurity.com) | [Brookline](https://klogixsecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/klogix-llc/) |
-| [Towerwall](https://towerwall.com) | [Framingham](https://towerwall.com/contact) | [LinkedIn](https://www.linkedin.com/company/towerwall-inc./) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [K logix](https://klogixsecurity.com) | [Brookline](https://klogixsecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/klogix-llc/) | [Kevin West](https://www.linkedin.com/in/kevinwest2/), Founder and CEO |
+| [Towerwall](https://towerwall.com) | [Framingham](https://towerwall.com/contact) | [LinkedIn](https://www.linkedin.com/company/towerwall-inc./) | [Michelle Drolet](https://www.linkedin.com/in/michelle-drolet-a926b79/), Founder and CEO |
 
 ## Other city maps
 
@@ -169,6 +169,7 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 - [officers.csv](officers.csv): one row per officer, with the page the name came from
 - [conferences.csv](conferences.csv): one row per conference
 - [companies.csv](companies.csv) and [service-providers.csv](service-providers.csv): one row per company, with the headquarters source
+- [service-provider-founders.csv](service-provider-founders.csv): one row per founder, with the page the name came from
 - [conferences-2027.ics](https://anshug.github.io/boston-cyber-map/conferences-2027.ics): import into Google Calendar, Outlook or Apple Calendar
 
 ## Add or correct an entry
